@@ -1,0 +1,9 @@
+# Robots.txt for Hebrew TCM & Natural Healing Website
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lorinaclinic.com/sitemap.xml
+
+# Disallow admin/API paths
+Disallow: /api/
